@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#02d9df">
+<title>Trade With Sudarshan™ | Official Trading Community</title>
+<style>
+  * { box-sizing: border-box; }
+  :root { --cyan:#00e6f2; --gold:#ffd400; --navy:#002235; --muted:#c7d9e9; }
+  body {
+    margin:0; min-height:100vh; padding:24px 14px;
+    display:flex; justify-content:center; align-items:center;
+    font-family: Inter, Arial, Helvetica, sans-serif; color:#fff;
+    background:radial-gradient(circle at 50% 45%, #eaffff 0%, #65f8f1 55%, #00d9df 100%);
+  }
+  .page {
+    width:min(100%, 866px); padding:18px 28px 32px; text-align:center;
+    border-radius:58px; overflow:hidden; position:relative;
+    background:radial-gradient(ellipse at 50% 28%, #06445b 0%, #002b40 47%, #001d30 100%);
+    box-shadow:0 22px 55px #003a4660, inset 0 1px 0 #ffffff15;
+  }
+  .official {
+    display:inline-flex; align-items:center; justify-content:center; gap:14px;
+    margin:0 auto 8px; padding:13px 28px; border:2px solid var(--gold);
+    border-radius:999px; background:#493b0b; color:var(--gold);
+    font-size:clamp(15px, 3vw, 28px); font-weight:800; letter-spacing:.2px;
+  }
+  .crown { font-size:1.15em; }
+  .portrait-wrap {
+    width:clamp(180px, 29vw, 282px); aspect-ratio:1; margin:0 auto 3px;
+    border:7px solid var(--cyan); border-radius:50%; padding:6px; position:relative;
+    background:#001c2d; box-shadow:0 0 0 5px #001827;
+  }
+  .portrait {
+    width:100%; height:100%; object-fit:cover; object-position:center;
+    border-radius:50%;
+  }
+  .online {
+    position:absolute; right:-4px; bottom:8px; width:48px; height:48px;
+    border-radius:50%; background:#00e78a; border:6px solid #001d30;
+  }
+  h1 { margin:2px 0 0; font-size:clamp(36px, 6.3vw, 66px); line-height:1.02; font-weight:900; }
+  .brand {
+    margin:0; color:var(--gold); font-size:clamp(39px, 7.5vw, 78px);
+    line-height:1.03; font-weight:950; letter-spacing:-1.5px;
+  }
+  .verified {
+    display:inline-grid; place-items:center; vertical-align:middle;
+    width:.75em; height:.75em; border-radius:50%; background:var(--cyan);
+    color:#002235; font-size:.62em; margin-left:4px;
+  }
+  .subtitle { margin:6px 0 25px; color:#d1e7f7; font-size:clamp(17px, 3.5vw, 34px); font-weight:650; }
+  .join {
+    display:flex; align-items:center; justify-content:center; gap:24px;
+    width:100%; min-height:130px; padding:18px; border-radius:44px;
+    border:3px solid var(--cyan); text-decoration:none; color:#fff;
+    background:linear-gradient(105deg,#079cf5,#00e4e8);
+    box-shadow:0 12px 32px #00ddec45; font-size:clamp(23px, 4.5vw, 44px);
+    font-weight:900; transition:transform .18s, filter .18s;
+  }
+  .join:hover { transform:translateY(-2px); filter:brightness(1.08); }
+  .telegram {
+    width:74px; height:74px; flex:0 0 74px; display:grid; place-items:center;
+    border-radius:50%; background:#fff; color:#08a9e5; font-size:43px;
+  }
+  .access { margin:18px 0 24px; color:#d6e8f7; font-size:clamp(17px, 3vw, 29px); font-weight:600; }
+  .lock { color:var(--cyan); margin-right:12px; }
+  .notice {
+    display:flex; align-items:flex-start; gap:22px; text-align:left;
+    margin:0 -5px 26px; padding:25px 34px; border:2px solid #e9bd00;
+    border-radius:38px; background:linear-gradient(110deg,#594000,#4a390c);
+    color:#fff1a0; font-size:clamp(16px, 2.8vw, 27px); line-height:1.48;
+  }
+  .warning { color:var(--gold); font-size:1.5em; line-height:1.1; }
+  .notice strong { color:var(--gold); }
+  .features { display:grid; gap:16px; }
+  .feature {
+    display:flex; align-items:center; gap:28px; text-align:left;
+    min-height:132px; padding:14px 28px; border:2px solid #3d5b76;
+    border-radius:40px; background:linear-gradient(110deg,#18374f,#203d57);
+    }
+  .feature-icon {
+    width:102px; height:102px; flex:0 0 102px; display:grid; place-items:center;
+    border-radius:50%; font-size:53px; font-weight:800;
+  }
+  .chart { color:#00e9f3; background:#006b7b; }
+  .brain { color:#00f2bb; background:#007c68; }
+  .shield { color:#ff83ef; background:#56228e; }
+  .feature h2 { margin:0 0 5px; font-size:clamp(20px, 3.2vw, 32px); }
+  .feature p { margin:0; color:#c6d9ed; font-size:clamp(16px, 2.7vw, 27px); }
+  @media (max-width:560px) {
+    body { padding:10px 8px; }
+    .page { padding:16px 14px 22px; border-radius:34px; }
+    .official { padding:10px 15px; gap:8px; }
+    .portrait-wrap { width:190px; }
+    .join { min-height:82px; border-radius:28px; gap:12px; }
+    .telegram { width:52px; height:52px; flex-basis:52px; font-size:30px; }
+    .notice { padding:18px 16px; border-radius:26px; gap:12px; }
+    .feature { min-height:100px; padding:12px 14px; gap:16px; border-radius:28px; }
+    .feature-icon { width:72px; height:72px; flex-basis:72px; font-size:38px; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1150872064341733');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1150872064341733&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<main class="page">
+  <div class="official"><span class="crown">♛</span> OFFICIAL TRADING COMMUNITY</div>
+  <div class="portrait-wrap">
+    <img class="portrait" src="data:image/
