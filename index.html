@@ -1,271 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#062d42">
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
-    (window, document,"script","https://connect.facebook.net/en_US/fbevents.js");
-    fbq("init","1150872064341733");
-    fbq("track","PageView");
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1150872064341733&ev=PageView&noscript=1"
-    alt=""></noscript>
-  <!-- End Meta Pixel Code -->
-  <title>Trade With Sudarshan | Official Trading Community</title>
-  <meta name="description" content="Free educational trading community. Learn Nifty, BankNifty and price action concepts.">
-  <style>
-    * { box-sizing: border-box; }
-    :root {
-      --cyan: #00e6f2;
-      --blue: #079df0;
-      --gold: #ffd21a;
-      --navy: #042b40;
-      --muted: #c5d9e7;
-    }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      padding: 28px 14px;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      color: #f7fbff;
-      font-family: Arial, Helvetica, sans-serif;
-      background:
-        radial-gradient(ellipse at 50% 10%, rgba(0,255,235,.5), transparent 45%),
-        linear-gradient(135deg, #00d7d0, #a4fff0 55%, #00bdbd);
-    }
-    .page {
-      width: min(100%, 860px);
-      padding: 24px clamp(18px, 4vw, 42px) 34px;
-      border: 1px solid rgba(0,238,255,.35);
-      border-radius: 48px;
-      background: linear-gradient(160deg, #03334a 0%, #05283e 58%, #061f36 100%);
-      box-shadow: 0 22px 55px rgba(0,30,45,.42), 0 0 28px rgba(0,238,255,.28);
-      text-align: center;
-      overflow: hidden;
-    }
-    .official {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      max-width: 100%;
-      padding: 12px 25px;
-      border: 2px solid #b68d00;
-      border-radius: 999px;
-      color: var(--gold);
-      background: rgba(112,83,0,.28);
-      font-size: clamp(14px, 2.8vw, 24px);
-      font-weight: 800;
-      letter-spacing: .3px;
-    }
-    .crown { font-size: 1.25em; }
-    .profile {
-      width: clamp(150px, 31vw, 250px);
-      aspect-ratio: 1;
-      margin: 10px auto 4px;
-      display: grid;
-      place-items: center;
-      border: 7px solid var(--cyan);
-      border-radius: 50%;
-      outline: 5px solid #031d31;
-      background:
-        radial-gradient(circle at 35% 30%, #f7d7b6 0 9%, transparent 10%),
-        linear-gradient(145deg, #f7d8b5, #b77748 48%, #173e51 49%, #092337);
-      box-shadow: 0 0 0 3px rgba(0,231,255,.2);
-      position: relative;
-    }
-    .profile span {
-      color: white;
-      font-size: clamp(45px, 10vw, 82px);
-      font-weight: 900;
-      text-shadow: 0 3px 12px #001a2a;
-    }
-    .profile::after {
-      content: "";
-      position: absolute;
-      width: 42px;
-      height: 42px;
-      right: -2px;
-      bottom: 8px;
-      border: 5px solid #05263b;
-      border-radius: 50%;
-      background: #00e58b;
-    }
-    h1 {
-      margin: 12px 0 0;
-      font-size: clamp(30px, 6.5vw, 58px);
-      line-height: 1.03;
-      letter-spacing: .5px;
-    }
-    .name {
-      margin: 0;
-      color: var(--gold);
-      font-size: clamp(34px, 7.4vw, 66px);
-      line-height: 1.08;
-      font-weight: 900;
-      overflow-wrap: anywhere;
-    }
-    .verified {
-      display: inline-grid;
-      place-items: center;
-      width: .72em;
-      height: .72em;
-      margin-left: 5px;
-border-radius: 50%;
-      color: #002c3c;
-      background: var(--cyan);
-      font-size: .58em;
-      vertical-align: .12em;
-    }
-    .subtitle {
-      margin: 8px 0 24px;
-      color: var(--muted);
-      font-size: clamp(17px, 3.5vw, 30px);
-      font-weight: 700;
-    }
-    .join {
-      min-height: 112px;
-      padding: 18px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 20px;
-      border: 2px solid #00dfff;
-      border-radius: 42px;
-      color: white;
-      background: linear-gradient(100deg, #0799ed, #00e3dc);
-      box-shadow: 0 12px 28px rgba(0,215,255,.22);
-      text-decoration: none;
-      font-size: clamp(21px, 4.6vw, 39px);
-      font-weight: 900;
-      transition: transform .18s ease, filter .18s ease;
-    }
-    .join:hover { transform: translateY(-2px); filter: brightness(1.08); }
-    .telegram {
-      width: 60px;
-      height: 60px;
-      flex: 0 0 60px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      color: #079fe8;
-      background: white;
-      font-size: 31px;
-    }
-    .access {
-      margin: 18px 0 26px;
-      color: #d1e1ed;
-      font-size: clamp(17px, 3.1vw, 26px);
-      font-weight: 700;
-    }
-    .lock { color: var(--cyan); margin-right: 9px; }
-    .notice {
-      margin: 0 0 26px;
-      padding: 22px 25px;
-      display: flex;
-      gap: 18px;
-      align-items: flex-start;
-      border: 2px solid #c29400;
-      border-radius: 36px;
-      color: #ffe36b;
-      background: rgba(113,76,0,.58);
-      text-align: left;
-      font-size: clamp(16px, 2.7vw, 25px);
-      line-height: 1.45;
-    }
-    .warning { font-size: 1.6em; line-height: 1; }
-    .notice strong { color: #ffce16; }
-    .features { display: grid; gap: 14px; }
-    .feature {
-      min-height: 116px;
-      padding: 13px 22px;
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      border: 1px solid rgba(174,216,241,.23);
-      border-radius: 34px;
-      background: linear-gradient(110deg, rgba(47,83,111,.62), rgba(36,62,89,.8));
-      text-align: left;
-    }
-    .feature-icon {
-      width: 82px;
-      height: 82px;
-      flex: 0 0 82px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      font-size: 42px;
-      font-weight: 900;
-    }
-    .chart { color: #00eafa; background: rgba(0,188,220,.25); }
-    .brain { color: #00f2b0; background: rgba(0,220,160,.22); }
-    .shield { color: #ed72ff; background: rgba(184,63,224,.25); }
-    .feature h2 { margin: 0 0 5px; font-size: clamp(18px, 3.1vw, 28px); }
-    .feature p { margin: 0; color: #c1d4e3; font-size: clamp(15px, 2.7vw, 24px); }
-    footer { margin-top: 22px; color: #9fb8c8; font-size: 13px; line-height: 1.5; }
-    @media (max-width: 520px) {
-      body { padding: 12px 8px; }
-      .page { border-radius: 30px; padding: 18px 14px 24px; }
-      .official { padding: 10px 14px; }
-      .join { min-height: 78px; border-radius: 28px; gap: 12px; }
-      .telegram { width: 46px; height: 46px; flex-basis: 46px; font-size: 24px; }
-      .notice { padding: 17px 15px; border-radius: 25px; gap: 12px; }
-      .feature { min-height: 94px; padding: 12px; gap: 14px; border-radius: 25px; }
-      .feature-icon { width: 62px; height: 62px; flex-basis: 62px; font-size: 32px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade With Sudarshan</title>
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;
+n.version='2.0';n.queue=[];
+t=b.createElement(e);t.async=true;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1150872064341733');
+fbq('track','PageView');
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:12px 8px;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#00d7d0,#a4fff0,#00bdbd);
+ color:white;
+}
+.page{
+ max-width:500px;margin:auto;
+ padding:16px 14px 20px;
+ text-align:center;
+ border-radius:26px;
+ background:linear-gradient(160deg,#03334a,#05283e,#061f36);
+ box-shadow:0 10px 35px #00334470;
+}
+.official{
+ display:inline-block;
+ padding:9px 15px;
+ border:1px solid #ffd21a;
+ border-radius:30px;
+ color:#ffd21a;
+ font-size:14px;
+ font-weight:bold;
+}
+.profile{
+ width:115px;height:115px;
+ margin:12px auto 5px;
+ border:5px solid #00e6f2;
+ border-radius:50%;
+ display:grid;place-items:center;
+ background:linear-gradient(135deg,#d9a77d,#17445b);
+ box-shadow:0 0 15px #00e6f2;
+}
+.profile span{font-size:48px;font-weight:900}
+h1{font-size:28px;margin:5px 0 0}
+.name{
+ color:#ffd21a;
+ font-size:36px;
+ font-weight:900;
+ margin:0;
+}
+.verified{
+ color:#003344;
+ background:#00e6f2;
+ border-radius:50%;
+ padding:3px 7px;
+ font-size:15px;
+}
+.subtitle{
+ color:#c5d9e7;
+ font-size:15px;
+ font-weight:bold;
+ margin:7px 0 15px;
+}
+.join{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ padding:13px 10px;
+ border:2px solid #00dfff;
+ border-radius:24px;
+ color:white;
+ background:linear-gradient(100deg,#0799ed,#00e3dc);
+ text-decoration:none;
+ font-size:21px;
+ font-weight:900;
+ box-shadow:0 7px 18px #00dfff44;
+}
+.telegram{
+ width:38px;height:38px;
+ display:grid;place-items:center;
+ border-radius:50%;
+ color:#079fe8;
+ background:white;
+ font-size:23px;
+}
+.access{
+ margin:12px 0 15px;
+ color:#d1e1ed;
+ font-size:15px;
+ font-weight:bold;
+}
+.notice{
+ display:flex;gap:10px;
+ padding:12px;
+ margin-bottom:14px;
+ border:1px solid #c29400;
+ border-radius:20px;
+ color:#ffe36b;
+ background:#714c0090;
+ text-align:left;
+ font-size:13px;
+ line-height:1.5;
+}
+.warning{font-size:22px}
+.features{display:grid;gap:9px}
+.feature{
+ display:flex;
+ align-items:center;
+ gap:13px;
+ padding:10px 12px;
+ min-height:72px;
+ border:1px solid #aed8f133;
+ border-radius:20px;
+ background:#2f536f99;
+ text-align:left;
+}
+.feature-icon{
+ width:48px;height:48px;
+ flex-shrink:0;
+ display:grid;place-items:center;
+ border-radius:50%;
+ font-size:26px;
+}
+.chart{color:#00eafa;background:#00bcdd40}
+.brain{color:#00f2b0;background:#00dca040}
+.shield{color:#ed72ff;background:#b83fe040}
+.feature h2{font-size:16px;margin:0 0 4px}
+.feature p{font-size:12px;color:#c1d4e3;margin:0}
+footer{
+ margin-top:13px;
+ color:#9fb8c8;
+ font-size:11px;
+ line-height:1.5;
+}
+</style>
 </head>
+
 <body>
-  <main class="page">
-    <div class="official"><span class="crown">♛</span> OFFICIAL TRADING COMMUNITY</div>
+<main class="page">
 
-    <!-- Replace the S below with your profile photo if you have one. -->
-    <div class="profile" aria-label="Sudarshan profile placeholder"><span>S</span></div>
+<div class="official">
+♛ OFFICIAL TRADING COMMUNITY
+</div>
 
-    <h1>TRADE WITH</h1>
-    <p class="name">SUDARSHAN<sup style="font-size:.35em">™</sup>
-      <span class="verified" aria-label="verified">✓</span>
-    </p>
-    <p class="subtitle">Nifty • BankNifty • Price Action Learning</p>
-<!-- IMPORTANT: Replace # with your real Telegram invite URL. -->
-    <a class="join" href="https://t.me/+TPzv5VFRUbA1YjI1" target="_blank" rel="noopener"
-       onclick="if (typeof fbq === 'function') fbq('track', 'Lead');">
-      <span class="telegram">➤</span>
-      <span>JOIN FREE TELEGRAM</span>
-    </a>
+<div class="profile"><span>S</span></div>
 
-    <p class="access"><span class="lock">▣</span> Free Direct Invite Access</p>
+<h1>TRADE WITH</h1>
+<p class="name">SUDARSHAN™ <span class="verified">✓</span></p>
 
-    <section class="notice">
-      <span class="warning">⚠</span>
-      <div><strong>SEBI Notice:</strong> Educational purposes only. We share market patterns for learning. We are NOT SEBI Registered.</div>
-    </section>
+<p class="subtitle">
+Nifty • BankNifty • Price Action Learning
+</p>
 
-    <section class="features" aria-label="Community benefits">
-      <article class="feature">
-        <div class="feature-icon chart">↗</div>
-        <div><h2>Daily Chart Setups</h2><p>Live Nifty &amp; BankNifty technicals</p></div>
-      </article>
-      <article class="feature">
-        <div class="feature-icon brain">✿</div>
-        <div><h2>Price Action Strategies</h2><p>Learn market structure &amp; trends</p></div>
-      </article>
-      <article class="feature">
-        <div class="feature-icon shield">⬟</div>
-        <div><h2>100% Free Learning</h2><p>No paid services or stock tips</p></div>
-      </article>
-    </section>
+<a class="join"
+href="https://t.me/+TPzv5VFRUbA1YjI1"
+target="_blank"
+rel="noopener"
+onclick="if(typeof fbq==='function')fbq('track','Lead')">
 
-    <footer>Trading involves risk. This page is for educational purposes only and does not provide investment advice.</footer>
-  </main>
+<span class="telegram">➤</span>
+JOIN FREE TELEGRAM
+
+</a>
+
+<p class="access">🔒 Free Direct Invite Access</p>
+
+<section class="notice">
+<span class="warning">⚠️</span>
+<div>
+<strong>SEBI Notice:</strong>
+Educational purposes only. We share market patterns for learning.
+We are NOT SEBI Registered.
+</div>
+</section>
+
+<section class="features">
+<div class="feature">
+<div class="feature-icon chart">↗</div>
+<div>
+<h2>Daily Chart Setups</h2>
+<p>Live Nifty &amp; BankNifty technicals</p>
+</div>
+</div>
+
+<div class="feature">
+<div class="feature-icon brain">✿</div>
+<div>
+<h2>Price Action Strategies</h2>
+<p>Learn market structure &amp; trends</p>
+</div>
+</div>
+
+<div class="feature">
+<div class="feature-icon shield">⬟</div>
+<div>
+<h2>100% Free Learning</h2>
+<p>No paid services or stock tips</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+Trading involves risk. Educational purposes only.
+</footer>
+
+</main>
 </body>
 </html>
